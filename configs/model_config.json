@@ -1,0 +1,4 @@
+{
+  "default_model": "gpt-4o",
+  "fallback_model": "claude-3"
+}
